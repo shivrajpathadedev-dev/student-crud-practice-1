@@ -9,27 +9,26 @@
     <link rel="stylesheet" href="./assets/CSS/style.css">
 </head>
 <body>
+    
+    <header class="header">Student Crud</header>
 
-    <div class="container mt-4">
+    <div class="container mt-5">
         <div class="row">
             <div class="col-md-4">
                 <div class="card">
                     <div class="card-body">
                         <form id="studentform">
-                            <label for="fname" class="text-primary">First Name<sup>*</sup></label>
-                            <input type="text" id="fname" class="form-control">
+                            <label for="fname" class="text-primary">First Name</label>
+                            <input type="text" class="form-control" id="fname">
+                            <label for="lname" class="text-primary mt-3">Last Name</label>
+                            <input type="text" class="form-control" id="lname">
+                            <label for="email" class="text-primary mt-3">Email</label>
+                            <input type="text" class="form-control" id="email">
+                            <label for="contact" class="text-primary mt-3">Contact</label>
+                            <input type="text" class="form-control" id="contact">
 
-                            <label for="lname" class="text-primary">Last Name<sup>*</sup></label>
-                            <input type="text" id="lname" class="form-control">
-
-                            <label for="email" class="text-primary">Email<sup>*</sup></label>
-                            <input type="text" id="email" class="form-control">
-
-                            <label for="contact" class="text-primary">Contact<sup>*</sup></label>
-                            <input type="text" id="contact" class="form-control">
-
-                            <button id="submitbtn" class="btn btn-sm btn-block btn-outline-primary mt-4">Add Student</button>
-                            <button type="button" id="updatebutton" class="btn btn-sm btn-block btn-outline-primary mt-4 d-none">Update Student</button>
+                            <button id="btnsubmitstudent" class="mt-3 btn btn-block btn-outline-primary">Add Student</button>
+                        <button type="button" id="btnupdatestudent" class="mt-3 btn btn-block btn-outline-primary d-none">Update Student</button>
                         </form>
                     </div>
                 </div>
@@ -38,23 +37,23 @@
                 <div class="card">
                     <div class="card-body">
                         <div class="table-responsive">
-                            <table class="table table-bordered">
+                            <table class="table table-bordered text-center">
                                 <thead>
                                     <tr>
                                         <th>Sr. No.</th>
-                                        <th>Full Name</th>
+                                        <th>Name</th>
                                         <th>Email</th>
                                         <th>Contact</th>
-                                        <th>Update Student</th>
-                                        <th>Delete Student</th>
+                                        <th>Edit</th>
+                                        <th>Remove</th>
                                     </tr>
                                 </thead>
                                 <tbody id="tablebody">
                                     <!-- <tr>
                                         <td>1</td>
-                                        <td>rohit</td>
-                                        <td>rohit@gmail.com</td>
-                                        <td>1234567890</td>
+                                        <td>ddd</td>
+                                        <td>ddd</td>
+                                        <td>dddd</td>
                                         <td><i class="fa-solid fa-pen-to-square fa-2x text-primary"></i></td>
                                         <td><i class="fa-solid fa-trash fa-2x text-danger"></i></td>
                                     </tr> -->
